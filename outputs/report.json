@@ -1,0 +1,636 @@
+{
+  "seed": 42,
+  "data": "deterministic seeded synthetic \u2014 no real farm/drone/imagery",
+  "health": {
+    "mean_ndvi": 0.6765,
+    "cells": 2304,
+    "area_ha": 5.76,
+    "healthy": {
+      "cells": 1885,
+      "pct": 81.8
+    },
+    "watch": {
+      "cells": 271,
+      "pct": 11.8
+    },
+    "stressed": {
+      "cells": 116,
+      "pct": 5.0
+    },
+    "critical": {
+      "cells": 32,
+      "pct": 1.4
+    }
+  },
+  "stress_zones": [
+    {
+      "id": 1,
+      "cells": 80,
+      "area_ha": 0.2,
+      "centroid_row": 34.1,
+      "centroid_col": 31.0,
+      "mean_ndvi": 0.34,
+      "min_ndvi": 0.068,
+      "severity": "critical",
+      "lat": 33.6506025,
+      "lon": 73.0517015
+    },
+    {
+      "id": 2,
+      "cells": 50,
+      "area_ha": 0.125,
+      "centroid_row": 5.1,
+      "centroid_col": 11.9,
+      "mean_ndvi": 0.417,
+      "min_ndvi": 0.286,
+      "severity": "critical",
+      "lat": 33.6519066,
+      "lon": 73.0506698
+    },
+    {
+      "id": 3,
+      "cells": 71,
+      "area_ha": 0.177,
+      "centroid_row": 24.2,
+      "centroid_col": 5.0,
+      "mean_ndvi": 0.425,
+      "min_ndvi": 0.259,
+      "severity": "critical",
+      "lat": 33.6510477,
+      "lon": 73.0502971
+    },
+    {
+      "id": 4,
+      "cells": 14,
+      "area_ha": 0.035,
+      "centroid_row": 41.4,
+      "centroid_col": 17.0,
+      "mean_ndvi": 0.448,
+      "min_ndvi": 0.386,
+      "severity": "stressed",
+      "lat": 33.6502743,
+      "lon": 73.0509453
+    },
+    {
+      "id": 5,
+      "cells": 36,
+      "area_ha": 0.09,
+      "centroid_row": 12.5,
+      "centroid_col": 27.2,
+      "mean_ndvi": 0.474,
+      "min_ndvi": 0.404,
+      "severity": "stressed",
+      "lat": 33.6515738,
+      "lon": 73.0514963
+    }
+  ],
+  "stress_metrics": {
+    "precision": 0.921,
+    "recall": 0.74,
+    "f1": 0.82,
+    "tp_cells": 233,
+    "fp_cells": 20,
+    "fn_cells": 82,
+    "tn_cells": 1969
+  },
+  "detections": [
+    {
+      "class": "irrigation_leak",
+      "x": 93,
+      "y": 13,
+      "w": 10,
+      "h": 14,
+      "score": 0.99,
+      "lat": 33.6501237,
+      "lon": 73.0499188,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 282,
+      "y": 73,
+      "w": 13,
+      "h": 23,
+      "score": 0.99,
+      "lat": 33.6500773,
+      "lon": 73.0500834,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 186,
+      "y": 172,
+      "w": 15,
+      "h": 25,
+      "score": 0.99,
+      "lat": 33.6500054,
+      "lon": 73.0500013,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 110,
+      "y": 230,
+      "w": 10,
+      "h": 16,
+      "score": 0.99,
+      "lat": 33.6499669,
+      "lon": 73.0499335,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 195,
+      "y": 246,
+      "w": 22,
+      "h": 24,
+      "score": 0.99,
+      "lat": 33.6499525,
+      "lon": 73.0500121,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 239,
+      "y": 295,
+      "w": 20,
+      "h": 19,
+      "score": 0.99,
+      "lat": 33.6499191,
+      "lon": 73.0500493,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "irrigation_leak",
+      "x": 209,
+      "y": 309,
+      "w": 13,
+      "h": 24,
+      "score": 0.99,
+      "lat": 33.6499072,
+      "lon": 73.0500203,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 310,
+      "y": 5,
+      "w": 11,
+      "h": 19,
+      "score": 0.856,
+      "lat": 33.6501277,
+      "lon": 73.0501067,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 144,
+      "y": 308,
+      "w": 24,
+      "h": 18,
+      "score": 0.854,
+      "lat": 33.6499101,
+      "lon": 73.0499689,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 274,
+      "y": 255,
+      "w": 9,
+      "h": 19,
+      "score": 0.853,
+      "lat": 33.6499478,
+      "lon": 73.0500748,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 82,
+      "y": 55,
+      "w": 18,
+      "h": 16,
+      "score": 0.852,
+      "lat": 33.6500928,
+      "lon": 73.0499127,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 365,
+      "y": 350,
+      "w": 11,
+      "h": 13,
+      "score": 0.852,
+      "lat": 33.6498816,
+      "lon": 73.0501543,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 59,
+      "y": 202,
+      "w": 20,
+      "h": 16,
+      "score": 0.851,
+      "lat": 33.649987,
+      "lon": 73.0498937,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "pest_damage",
+      "x": 351,
+      "y": 95,
+      "w": 22,
+      "h": 14,
+      "score": 0.849,
+      "lat": 33.6500648,
+      "lon": 73.0501469,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "missing_plant",
+      "x": 240,
+      "y": 261,
+      "w": 19,
+      "h": 11,
+      "score": 0.712,
+      "lat": 33.6499464,
+      "lon": 73.0500497,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "missing_plant",
+      "x": 354,
+      "y": 301,
+      "w": 14,
+      "h": 20,
+      "score": 0.712,
+      "lat": 33.6499144,
+      "lon": 73.0501461,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "missing_plant",
+      "x": 121,
+      "y": 308,
+      "w": 14,
+      "h": 26,
+      "score": 0.705,
+      "lat": 33.6499072,
+      "lon": 73.0499447,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 234,
+      "y": 151,
+      "w": 24,
+      "h": 8,
+      "score": 0.68,
+      "lat": 33.6500266,
+      "lon": 73.0500467,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 78,
+      "y": 284,
+      "w": 15,
+      "h": 13,
+      "score": 0.68,
+      "lat": 33.6499291,
+      "lon": 73.049908,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 250,
+      "y": 18,
+      "w": 23,
+      "h": 25,
+      "score": 0.679,
+      "lat": 33.6501162,
+      "lon": 73.0500601,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 317,
+      "y": 187,
+      "w": 20,
+      "h": 24,
+      "score": 0.679,
+      "lat": 33.649995,
+      "lon": 73.0501167,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 23,
+      "y": 220,
+      "w": 19,
+      "h": 13,
+      "score": 0.679,
+      "lat": 33.6499752,
+      "lon": 73.0498621,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 44,
+      "y": 52,
+      "w": 25,
+      "h": 17,
+      "score": 0.678,
+      "lat": 33.6500946,
+      "lon": 73.0498829,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 177,
+      "y": 78,
+      "w": 9,
+      "h": 17,
+      "score": 0.676,
+      "lat": 33.6500759,
+      "lon": 73.0499909,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 328,
+      "y": 84,
+      "w": 14,
+      "h": 15,
+      "score": 0.676,
+      "lat": 33.6500723,
+      "lon": 73.0501236,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    },
+    {
+      "class": "weed_patch",
+      "x": 112,
+      "y": 48,
+      "w": 10,
+      "h": 17,
+      "score": 0.671,
+      "lat": 33.6500975,
+      "lon": 73.0499352,
+      "gsd_m": 0.08,
+      "heading_deg": 0.0
+    }
+  ],
+  "detection_metrics": {
+    "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 26,
+      "fp": 0,
+      "fn": 0
+    },
+    "per_class": {
+      "weed_patch": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "irrigation_leak": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_plant": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "pest_damage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "iou_threshold": 0.3,
+    "detections": 26,
+    "ground_truth": 26
+  },
+  "route": {
+    "waypoints": [
+      {
+        "seq": 1,
+        "label": "Zone 4",
+        "lat": 33.6502743,
+        "lon": 73.0509453,
+        "leg_m": 92.7,
+        "action": "spray+inspect"
+      },
+      {
+        "seq": 2,
+        "label": "Zone 1",
+        "lat": 33.6506025,
+        "lon": 73.0517015,
+        "leg_m": 78.9,
+        "action": "spray+inspect"
+      },
+      {
+        "seq": 3,
+        "label": "Zone 5",
+        "lat": 33.6515738,
+        "lon": 73.0514963,
+        "leg_m": 109.7,
+        "action": "spray+inspect"
+      },
+      {
+        "seq": 4,
+        "label": "Zone 2",
+        "lat": 33.6519066,
+        "lon": 73.0506698,
+        "leg_m": 85.0,
+        "action": "spray+inspect"
+      },
+      {
+        "seq": 5,
+        "label": "Zone 3",
+        "lat": 33.6510477,
+        "lon": 73.0502971,
+        "leg_m": 101.5,
+        "action": "spray+inspect"
+      }
+    ],
+    "total_m": 467.8,
+    "nn_total_m": 467.8,
+    "saved_pct": 0.0,
+    "flight_min": 0.97,
+    "battery_segments": 1,
+    "spray_litres": 7.52,
+    "speed_mps": 8.0
+  },
+  "coverage": {
+    "lanes": 14,
+    "waypoints_xy": [
+      [
+        9.0,
+        0
+      ],
+      [
+        9.0,
+        240.0
+      ],
+      [
+        27.0,
+        240.0
+      ],
+      [
+        27.0,
+        0
+      ],
+      [
+        45.0,
+        0
+      ],
+      [
+        45.0,
+        240.0
+      ],
+      [
+        63.0,
+        240.0
+      ],
+      [
+        63.0,
+        0
+      ],
+      [
+        81.0,
+        0
+      ],
+      [
+        81.0,
+        240.0
+      ],
+      [
+        99.0,
+        240.0
+      ],
+      [
+        99.0,
+        0
+      ],
+      [
+        117.0,
+        0
+      ],
+      [
+        117.0,
+        240.0
+      ],
+      [
+        135.0,
+        240.0
+      ],
+      [
+        135.0,
+        0
+      ],
+      [
+        153.0,
+        0
+      ],
+      [
+        153.0,
+        240.0
+      ],
+      [
+        171.0,
+        240.0
+      ],
+      [
+        171.0,
+        0
+      ],
+      [
+        189.0,
+        0
+      ],
+      [
+        189.0,
+        240.0
+      ],
+      [
+        207.0,
+        240.0
+      ],
+      [
+        207.0,
+        0
+      ],
+      [
+        225.0,
+        0
+      ],
+      [
+        225.0,
+        240.0
+      ],
+      [
+        240.0,
+        240.0
+      ],
+      [
+        240.0,
+        0
+      ]
+    ],
+    "distance_m": 3591.0,
+    "coverage_ha": 5.76,
+    "swath_m": 18.0
+  },
+  "benchmark": {
+    "runs": 12,
+    "tile_px": 384,
+    "detection_ms_median": 25.1,
+    "ndvi_cluster_ms_median": 0.58,
+    "tiles_per_second": 39.8,
+    "note": "CPU, pure Python stdlib, synthetic tile; indicative edge latency"
+  }
+}
