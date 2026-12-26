@@ -1,0 +1,11 @@
+{
+  "scenario": "Edge latency benchmark",
+  "seed": 42,
+  "command": "python -m aeroscout benchmark --seed 42",
+  "expected": {
+    "detection_ms_median": 25.1,
+    "tiles_per_second": 39.8,
+    "ndvi_cluster_ms_median": 0.58,
+    "runs": 12
+  }
+}

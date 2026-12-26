@@ -1,0 +1,16 @@
+{
+  "scenario": "Full field survey",
+  "seed": 42,
+  "command": "python -m aeroscout demo --seed 42",
+  "field": {
+    "rows": 48,
+    "cols": 48,
+    "cell_m": 5.0,
+    "area_ha": 5.76
+  },
+  "expected": {
+    "stress_zones": 5,
+    "route_m": 467.8,
+    "spray_litres": 7.52
+  }
+}

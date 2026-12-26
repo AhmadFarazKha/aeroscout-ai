@@ -1,0 +1,18 @@
+{
+  "scenario": "Aerial small-object inspection tile",
+  "seed": 42,
+  "tile_px": 384,
+  "classes": [
+    "weed_patch",
+    "irrigation_leak",
+    "missing_plant",
+    "pest_damage"
+  ],
+  "expected": {
+    "ground_truth": 26,
+    "detections": 26,
+    "precision": 1.0,
+    "recall": 1.0,
+    "note": "synthetic tile; proves pipeline logic, not real-imagery accuracy"
+  }
+}
