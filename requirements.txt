@@ -1,0 +1,1 @@
+Pillow>=10.0  # chart rendering only; core pipeline is pure stdlib

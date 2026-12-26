@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeroscout-ai"
+version = "1.0.0"
+description = "Civilian drone crop-health (NDVI) + aerial small-object inspection: stress clustering, GPS geotagging, spray route planning, edge benchmark. Pure Python, seeded synthetic data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+aeroscout = "aeroscout.cli:main"
+
+[tool.setuptools]
+packages = ["aeroscout"]
